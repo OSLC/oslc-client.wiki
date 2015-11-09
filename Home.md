@@ -30,7 +30,8 @@ The goal is to minimize the cost of developing the OSLC 3.0 specifications, refe
 
 ## [[DevelopingOslc4Js | Developing oslc.js]]
 ## [[JazzAuthentication | Jazz Authentication in JavaScript]]
-## [[JavaScriptRDF | Using RDF in JavaScript and Node.js]]## [[JaonLdForRDF | Using JSON-LD instead of RDF Directly]]
+## [[JavaScriptRDF | Using RDF in JavaScript and Node.js]]
+## [[JaonLdForRDF | Using JSON-LD instead of RDF Directly]]
 ## [[DevelopingOslc4Js | Developing oslc.js]]
 ## [[SampleOslcCmClient | Sample OSLC Change Management Client App]]
 
