@@ -3,6 +3,14 @@ oslc-client is an OSLC4JS sub-project to develop a JavaScript Node.js module sup
 
 oslc-client exploits the dynamic and asynchronous capabilities of JavaScript and Node.js to build and API that can easily adapt to any OSLC domain, extensions to domains, and/or integrations between domains.
 
+### Governance
+
+oslc-client, like all the OSLC4JS projects is Open Source software using the Apache v2 license. 
+- [OSLC/oslc-client](https://github.com/OSLC/oslc-client) GitHub Project: provides source code management
+- [Wiki](https://github.com/OSLC/oslc-client/wiki) This Wiki: provides project design and detailed documentation
+- [Track & Plan](https://hub.jazz.net/project/jamsden/oslc-client/track) IBM DevOps Services Track & Plan: used for project planning and issue management
+- [npm package](https://www.npmjs.com/) The Node module is published as an npm package, install with `npm install oslc-client`
+
 ## Motivation
 
 OSLC defines a set of REST services layered on top of W3C Linked Data Platform (LDP). Although the Node.js http, connect or express packages could be used to develop OSLC client applications that directly access the REST services, some client developers may wish to have a more logical API that exposes OSLC capabilities and interactions in a simpler, higher-level, and possibly less error prone way. This is the goal of the oslc-client API. Rather than dealing directly with HTTP headers, requests, creating raw entity request bodies, parsing raw entity response bodies, or dealing directly with OAuth authentication, a client developer can simply make logical API functions that use simple JavaScript (JSON) arguments. 
