@@ -40,7 +40,7 @@ Because all of the oslc-client function calls involve one or more HTTP requests,
 
 The async package (or some other way of sequencing asynchronous functions) is required to sequence some of the functions. In the example above, the client has to connect to a server and use a root container before it can read or write any resources. Similarly it is often necessary to read a resource before it is updated in order to get the current values.
 
-Notice that since oslc-client callback function signatures are consistent with the async package, the same callback functions may be useful for async or oslc-client API functions, depending on the need. For example, the callback for the oslc-client connect function is the same as the callback for the async connect function used to sequence the functions.
+Notice that since oslc-client callback function signatures are consistent with the async package, the same callback functions may be useful for async or oslc-client API functions, depending on the need. For example, the callback for the oslc-client connect function is the same as the callback for the async connect function used to sequence the functions. When the connection has completed, the server.connect function implementation callback can be used directly for the async connect callback, eliminating the need to create a new wrapper callback function.
 
 Of course the OSLC REST services are still available to use directly. So if there's something you need to do that either isn't provided by the client API, or is inconvenient for some reason, then by all means create the HTTP request and handle the raw response directly.
 
