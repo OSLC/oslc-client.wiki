@@ -46,9 +46,10 @@ Of course the OSLC REST services are still available to use directly. So if ther
 
 The rest of this Wiki explores some of the design issues and other considerations that had to be addressed in developing the oslc-client API, and provides additional documentation on how to use the API to develop client applications. Additional sample code is in the oslc-client/examples folder on GitHub.
 
-## [[DevelopingOslcClient | Developing oslc-client.js]]
+## [[Developing oslc-client.js | DevelopingOslcClient]]
 ## [[JazzAuthentication | Jazz Authentication in JavaScript]]
 ## [[JavaScriptRDF | Using RDF in JavaScript and Node.js]]
 ## [[JaonLdForRDF | Using JSON-LD instead of RDF Directly]]
 ## [[SampleOslcCmClient | Sample OSLC Change Management Client App]]
+
 
