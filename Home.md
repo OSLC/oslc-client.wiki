@@ -8,8 +8,8 @@ oslc-client exploits the dynamic and asynchronous capabilities of JavaScript and
 OSLC defines a set of REST services layered on top of W3C Linked Data Platform (LDP). Although the Node.js http, connect or express packages could be used to develop OSLC client applications that directly access the REST services, some client developers may wish to have a more logical API that exposes OSLC capabilities and interactions in a simpler, higher-level, and possibly less error prone way. This is the goal of the oslc-client API. Rather than dealing directly with HTTP headers, requests, creating raw entity request bodies, parsing raw entity response bodies, or dealing directly with OAuth authentication, a client developer can simply make logical API functions that use simple JavaScript (JSON) arguments. 
 
 For example, the following code show how to use the oslc-client API to connect to an OSLC Change Management server, login, use a particular project area, read and update a change request.
-`
-async.series([
+
+    async.series([
 	function connect(callback) {server.connect(userName, password, callback);},
 	function use(callback) {server.use(providerContainerName, callback);},
 	function read(callback) {
@@ -34,8 +34,8 @@ async.series([
 		console.log('Done');
 		callback(null);
 	}
-]);
-`
+    ]);
+
 The rest of this Wiki explores some of the design issues and other considerations that had to be addressed in developing the oslc-client API, and provides additional documentation on how to use the API to develop client applications. Additional sample code is in the oslc-client/examples folder on GitHub.
 
 ## [[DevelopingOslc4Js | Developing oslc.js]]
