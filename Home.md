@@ -9,32 +9,32 @@ OSLC defines a set of REST services layered on top of W3C Linked Data Platform (
 
 For example, the following code show how to use the oslc-client API to connect to an OSLC Change Management server, login, use a particular project area, read and update a change request.
 
-    async.series([
-	function connect(callback) {server.connect(userName, password, callback);},
-	function use(callback) {server.use(providerContainerName, callback);},
-	function read(callback) {
-		server.read(changeRequestID, function(err, result) {
-			if (!err) {
-				changeRequest = result;
-				console.log('Got Change Request: ')
-				console.log(changeRequest);
-			}
-			callback(err, changeRequest);
-		});
-	},
-	function update(callback) {
-		changeRequest.description = changeRequest.description + new Date();
-		server.update(changeRequest, function (err) {
-			if (!err) console.log('Updated: '+changeRequest.id);			
-			callback(err);
-		});
-	},
-	function cleanup(callback) {
-		server.disconnect();
-		console.log('Done');
-		callback(null);
-	}
-    ]);
+	async.series([
+		function connect(callback) {server.connect(userName, password, callback);},
+		function use(callback) {server.use(providerContainerName, callback);},
+		function read(callback) {
+			server.read(changeRequestID, function(err, result) {
+				if (!err) {
+					changeRequest = result;
+					console.log('Got Change Request: ')
+					console.log(changeRequest);
+				}
+				callback(err, changeRequest);
+			});
+		},
+		function update(callback) {
+			changeRequest.description = changeRequest.description + new Date();
+			server.update(changeRequest, function (err) {
+				if (!err) console.log('Updated: '+changeRequest.id);			
+				callback(err);
+			});
+		},
+		function cleanup(callback) {
+			server.disconnect();
+			console.log('Done');
+			callback(null);
+		}
+	]);
 
 The rest of this Wiki explores some of the design issues and other considerations that had to be addressed in developing the oslc-client API, and provides additional documentation on how to use the API to develop client applications. Additional sample code is in the oslc-client/examples folder on GitHub.
 
