@@ -36,6 +36,14 @@ For example, the following code show how to use the oslc-client API to connect t
 		}
 	]);
 
+Because all of the oslc-client function calls involve one or more HTTP requests, they are all written to be asynchronous calls requiring a callback function. The design of the API is based on a consistent format for the callback functions. Each callback function is essentially supporting an asynchronous return of an error status and zero or more return values.  
+
+The async package (or some other way of sequencing asynchronous functions) is required to sequence some of the functions. In the example above, the client has to connect to a server and use a root container before it can read or write any resources. Similarly it is often necessary to read a resource before it is updated in order to get the current values.
+
+Notice that since oslc-client callback function signatures are consistent with the async package, the same callback functions may be useful for async or oslc-client API functions, depending on the need. For example, the callback for the oslc-client connect function is the same as the callback for the async connect function used to sequence the functions.
+
+Of course the OSLC REST services are still available to use directly. So if there's something you need to do that either isn't provided by the client API, or is inconvenient for some reason, then by all means create the HTTP request and handle the raw response directly.
+
 The rest of this Wiki explores some of the design issues and other considerations that had to be addressed in developing the oslc-client API, and provides additional documentation on how to use the API to develop client applications. Additional sample code is in the oslc-client/examples folder on GitHub.
 
 ## [[DevelopingOslc4Js | Developing oslc.js]]
