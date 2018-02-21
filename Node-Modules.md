@@ -1,4 +1,4 @@
-Are defined in a hierarchy of folders containing node_modules folder.
+Node modules are defined in a hierarchy of folders containing node_modules folder.
 A node_modules folder contains:
 * package.json - describes the module
 * usually index.js - does the requires for all the module parts and is invoked automatically by the Node when it looks up a module
